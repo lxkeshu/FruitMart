@@ -175,7 +175,7 @@ const App = () => {
       </header>
 
       {/* Hero Section */}
-      <section className="bg-gradient-to-r from-green-400 to-blue-500 text-white py-20">
+      <section className="main bg-gradient-to-r from-green-400 to-blue-500 text-white py-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h1 className="text-5xl font-bold mb-6">Fresh Fruits Delivered to Your Door</h1>
           <p className="text-xl mb-8">Handpicked, farm-fresh fruits with free delivery on orders over $50</p>
